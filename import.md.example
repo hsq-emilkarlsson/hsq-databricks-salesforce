@@ -1,0 +1,7 @@
+import requests
+
+shortcode = "<your-sfcc-shortcode>"
+org_id = "<your-sfcc-org-id>"
+site_id = "husqvarna_se"
+
+url = f"https://{shortcode}.api.commercecloud.salesforce.com/checkout/orders/v1/organizations/{org_id}/orders?siteId={site_id}&limit=1"

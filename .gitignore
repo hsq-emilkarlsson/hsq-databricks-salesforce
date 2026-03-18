@@ -1,0 +1,37 @@
+# === SECRETS — aldrig committa dessa ===
+.env
+.env.*
+!.env.example
+connect.md
+import.md
+select.md
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+env/
+.python-version
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Övrigt ===
+*.log
+.pytest_cache/
+.mypy_cache/
